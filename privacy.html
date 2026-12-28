@@ -10,7 +10,7 @@
     <main>
       <nav><a href="index.html">FitTrack</a><a href="delete-account.html">Delete your account</a></nav>
       <h1>Privacy policy</h1>
-      <p class="meta">FitTrack · Android app · Effective 25 December 2026</p>
+      <p class="meta">FitTrack · Android app · Effective 28 December 2026</p>
       <p class="note">
         FitTrack is in early testing. This policy describes what the app does today, and we will
         update it, after legal review, before FitTrack becomes generally available.
@@ -18,9 +18,13 @@
 
       <h2>Summary</h2>
       <ul>
-        <li>FitTrack works fully without an account. Without one, your data stays on your phone.</li>
+        <li>FitTrack works fully without an account. Without one, your log stays on your phone.</li>
         <li>If you sign in with Google, your log is backed up to servers in Mumbai, India.</li>
         <li>We don’t sell your data, show ads, or use analytics or tracking SDKs.</li>
+        <li>
+          If FitTrack breaks, it sends us a short crash report, with or without an account. It never
+          includes what you log, your name or your account. You can turn this off.
+        </li>
         <li>You can export your data and delete your account at any time.</li>
       </ul>
 
@@ -70,16 +74,57 @@
         <li>The camera is used only while you scan a barcode or photograph a label.</li>
       </ul>
 
+      <h3>Crash reports</h3>
+      <p>
+        When a screen or the whole app breaks, or your log won’t open, FitTrack sends us a short report
+        so that we can find and fix the problem. This is on from the start, whether or not you have an
+        account.
+      </p>
+      <p>A report contains:</p>
+      <ul>
+        <li>the kind of error, its number if it has one, and where in our code it happened;</li>
+        <li>which screen was open, such as Add food, but nothing that was on it;</li>
+        <li>the version of FitTrack;</li>
+        <li>your phone’s model and Android version;</li>
+        <li>the day it happened.</li>
+      </ul>
+      <p>
+        A report never contains your food, water, exercise, weight, profile or goals, anything you
+        typed, scanned or photographed, or your name, email or account ID. We don’t link reports to you
+        or your account.
+      </p>
+      <p>
+        Reports go over the internet, so the service that stores them for us, Supabase, receives your IP
+        address when one arrives. We don’t add it to the report.
+      </p>
+      <p>If you are offline, up to five reports wait on your phone until FitTrack can send them.</p>
+      <p>
+        To turn this off, open You, then Your data, and switch off Send crash reports. Reports still
+        waiting on your phone are not sent: they are deleted at once, or the next time you open
+        FitTrack. We can’t find and delete reports already sent, because nothing in them says they are
+        yours.
+      </p>
+
+      <h3>App updates</h3>
+      <p>
+        When you open FitTrack, it checks for an update with Expo, the service that delivers our
+        updates. Expo receives a random ID made for this installation, your IP address, that the phone
+        runs Android, and which build and update of FitTrack you have. If an update fails to start, it
+        also receives which one, and the text of an error in the update system itself. It does not
+        receive your log, name, email or account ID. The crash report switch does not change this.
+      </p>
+
       <h2>Where your data is stored</h2>
       <p>
         Backed-up data is stored with Supabase on servers in Mumbai, India, encrypted in transit and at
         rest. Database rules ensure only you can read your data. Google handles sign-in.
+        Crash reports are stored there too, in a table of their own, not with your log or account.
       </p>
 
       <h2>Who we share it with</h2>
       <p>
         Nobody, except the service providers that run FitTrack for us (Supabase for storage, Google for
-        sign-in), who process it only to provide those services. We will disclose data if Indian law
+        sign-in, Expo for app updates), who process it only to provide those services. We will disclose data if Indian law
         requires it.
       </p>
 
@@ -87,7 +132,8 @@
       <p>
         Until you delete your account. Signing out removes your data from that phone but keeps the
         backup, so you can sign in again. Deleting your account removes everything; see
-        <a href="delete-account.html">how to delete your account</a>.
+        <a href="delete-account.html">how to delete your account</a>. We delete crash
+        reports after 90 days, whether or not you have an account.
       </p>
 
       <h2>Your rights</h2>
