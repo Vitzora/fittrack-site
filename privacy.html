@@ -20,7 +20,11 @@
       <ul>
         <li>SteadyBite works fully without an account. Without one, your log stays on your phone.</li>
         <li>If you sign in with Google, your log is backed up to servers in Mumbai, India.</li>
-        <li>We don’t sell your data, show ads, or use analytics or tracking SDKs.</li>
+        <li>We don’t sell your data, show ads, or add advertising or tracking SDKs.</li>
+        <li>
+          The Google tool that reads barcodes and nutrition labels sends Google some diagnostic and
+          usage data. It is described under Barcodes and nutrition labels.
+        </li>
         <li>
           If SteadyBite breaks, it sends us a short crash report, with or without an account. It never
           includes what you log, your name or your account. You can turn this off.
@@ -72,6 +76,15 @@
           uploaded.
         </li>
         <li>The camera is used only while you scan a barcode or photograph a label.</li>
+        <li>
+          Barcodes and labels are read on your phone by Google’s ML Kit. ML Kit sends Google data for
+          diagnostics and usage analytics: your phone’s maker, model, Android version and hardware for
+          machine learning; the app’s package name and version; an ID made for this installation;
+          settings such as image size and format; the size of what was processed; how long it took; and
+          events and error codes. Your photos and the text read from them are not part of this data. We
+          can’t switch this off. See
+          <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google’s description</a>.
+        </li>
       </ul>
 
       <h3>Crash reports</h3>
@@ -124,7 +137,8 @@
       <h2>Who we share it with</h2>
       <p>
         Nobody, except the service providers that run SteadyBite for us (Supabase for storage, Google for
-        sign-in, Expo for app updates), who process it only to provide those services. We will disclose data if Indian law
+        sign-in, Expo for app updates), who process it only to provide those services. Google also
+        receives the ML Kit data described above. We will disclose data if Indian law
         requires it.
       </p>
 
